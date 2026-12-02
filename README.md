@@ -63,4 +63,4 @@ tools/TiaPfad.ps1                       TIA-Ordner finden, prüfen, merken
 
 ---
 
-<sub>Paul-Rafael Hasan-Man</sub>
+<sub>Entwickelt von **Paul-Rafael Hasan-Man** · [paul-rafael.com](https://paul-rafael.com)</sub>
